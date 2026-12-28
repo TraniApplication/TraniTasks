@@ -1,11 +1,11 @@
 # TraniTasks
 
-## Download
-Get `TraniTasks.exe` from the [latest release](https://github.com/TraniApplication/TraniTasks/releases/latest).
-
 A simple, offline desktop task manager for Windows, built with Python, Qt (PySide6) and SQLite.
 
 > **DO NOT STORE PASSWORDS IN TRANITASKS!**
+
+## Download
+Get `TraniTasks.exe` from the [latest release](https://github.com/TraniApplication/TraniTasks/releases/latest).
 
 ## Features
 - **Dashboard:** pending, completed, due today and overdue counts, progress and due-soon list
