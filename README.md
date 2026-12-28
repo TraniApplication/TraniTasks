@@ -86,3 +86,5 @@ Tests need Windows. Run them alone with `python -m unittest -v tests.test_app`
 ## License
 The source code is released under the [MIT License](LICENSE). The interface uses Qt for Python
 (PySide6), available under the LGPLv3. If you distribute the `.exe`, you must meet its terms.
+
+See [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt) for third-party notices.
