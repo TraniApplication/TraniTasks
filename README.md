@@ -7,7 +7,8 @@ A simple, offline desktop task manager for Windows, built with Python, Qt (PySid
 ## Download
 Get `TraniTasks.exe` from the [latest release](https://github.com/TraniApplication/TraniTasks/releases/latest).
 
-## Features
+## Features<img width="1110" height="743" alt="image" src="https://github.com/user-attachments/assets/bff1acc4-4ea2-4aec-b0f5-a6ae4c9a54d3" />
+
 - **Dashboard:** pending, completed, due today and overdue counts, progress and due-soon list
 - **Tasks:** title, description, priority, due date, category, search and filters
 - **Categories:** create, rename and delete your own
@@ -17,6 +18,11 @@ Get `TraniTasks.exe` from the [latest release](https://github.com/TraniApplicati
 - **Themes:** dark and light
 - **Settings:** date format, due-soon window, start screen, delete confirmation
 - **Data tools:** backup, restore and CSV export
+
+## Images
+
+![Uploading image.png…]()
+
 
 ## Requirements
 Windows 10 (version 1809 or later) or Windows 11, 64-bit. The built `.exe` needs no Python
